@@ -1,0 +1,517 @@
+/*=========================
+        GLOBAL
+=========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    overflow-x:hidden;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/*=========================
+        HEADER
+=========================*/
+
+.header{
+    min-height:100vh;
+    width:100%;
+    background-image:
+    linear-gradient(rgba(4,9,30,0.7),
+    rgba(4,9,30,0.7)),
+    url(images/banner.png);
+
+    background-position:center;
+    background-size:cover;
+    position:relative;
+}
+
+/*=========================
+      NAVIGATION
+=========================*/
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:2% 6%;
+}
+
+nav img{
+    width:150px;
+}
+
+.nav-links{
+    flex:1;
+    text-align:right;
+}
+
+.nav-links ul li{
+    list-style:none;
+    display:inline-block;
+    padding:8px 12px;
+    position:relative;
+}
+
+.nav-links ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-size:13px;
+    font-weight:500;
+}
+
+.nav-links ul li::after{
+    content:"";
+    width:0%;
+    height:2px;
+    background:#f44336;
+    display:block;
+    margin:auto;
+    transition:.5s;
+}
+
+.nav-links ul li:hover::after{
+    width:100%;
+}
+
+/*=========================
+      HERO SECTION
+=========================*/
+
+.text-box{
+    width:90%;
+    color:#fff;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+}
+
+.text-box h1{
+    font-size:62px;
+}
+
+.text-box p{
+    margin:10px 0 40px;
+    font-size:14px;
+    color:#fff;
+}
+
+.hero-btn{
+    display:inline-block;
+    text-decoration:none;
+    color:#fff;
+    border:1px solid #fff;
+    padding:12px 34px;
+    background:transparent;
+    cursor:pointer;
+    transition:.5s;
+}
+
+.hero-btn:hover{
+    background:#f44336;
+    border-color:#f44336;
+}
+
+/*=========================
+      MOBILE ICONS
+=========================*/
+
+nav .fa-solid{
+    display:none;
+}
+
+/*=========================
+      COURSE SECTION
+=========================*/
+
+.course{
+    width:80%;
+    margin:auto;
+    text-align:center;
+    padding-top:100px;
+}
+
+.course h1{
+    font-size:36px;
+    font-weight:600;
+}
+
+.course p{
+    color:#777;
+    font-size:14px;
+    line-height:22px;
+    padding:10px;
+}
+
+.course-container{
+    margin-top:5%;
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.course-container .course{
+    flex-basis:31%;
+    background:#fff3f3;
+    border-radius:10px;
+    margin-bottom:5%;
+    padding:20px 12px;
+    transition:.5s;
+}
+
+.course-container .course:hover{
+    box-shadow:0 0 20px rgba(0,0,0,.2);
+}
+
+.course-container .course h3{
+    margin:10px 0;
+}
+
+/*=========================
+     MOBILE RESPONSIVE
+=========================*/
+
+@media(max-width:700px){
+
+    .text-box h1{
+        font-size:20px;
+    }
+
+    nav img{
+        width:120px;
+    }
+
+    .nav-links{
+        position:fixed;
+        background:#f44336;
+        height:100vh;
+        width:200px;
+        top:0;
+        right:-200px;
+        text-align:left;
+        z-index:1000;
+        transition:.5s;
+    }
+
+    .nav-links ul{
+        padding:30px;
+    }
+
+    .nav-links ul li{
+        display:block;
+        margin:18px 0;
+    }
+
+    .nav-links ul li a{
+        font-size:15px;
+    }
+
+    nav .fa-solid{
+        display:block;
+        color:#fff;
+        font-size:22px;
+        margin:15px;
+        cursor:pointer;
+    }
+
+    .course-container{
+        flex-direction:column;
+    }
+
+}
+/*=========================
+        CAMPUS
+=========================*/
+
+.campus{
+    width:80%;
+    margin:auto;
+    text-align:center;
+    padding-top:50px;
+}
+
+.campus h1{
+    font-size:36px;
+    font-weight:600;
+}
+
+.campus p{
+    color:#777;
+    font-size:14px;
+    line-height:22px;
+    padding:10px;
+}
+
+.campus-row{
+    margin-top:5%;
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.campus-col{
+    flex-basis:32%;
+    border-radius:10px;
+    position:relative;
+    overflow:hidden;
+}
+
+.campus-col img{
+    width:100%;
+    display:block;
+}
+
+.layer{
+    background:transparent;
+    height:100%;
+    width:100%;
+    position:absolute;
+    top:0;
+    left:0;
+    transition:.5s;
+}
+
+.layer:hover{
+    background:rgba(226,0,0,0.7);
+}
+
+.layer h3{
+    width:100%;
+    color:#fff;
+    font-size:26px;
+    font-weight:500;
+    position:absolute;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+    opacity:0;
+    transition:.5s;
+}
+
+.layer:hover h3{
+    bottom:49%;
+    opacity:1;
+}
+
+/*=========================
+       FACILITIES
+=========================*/
+
+.facilities{
+    width:80%;
+    margin:auto;
+    text-align:center;
+    padding-top:100px;
+}
+
+.facilities h1{
+    font-size:36px;
+}
+
+.facilities p{
+    color:#777;
+    font-size:14px;
+    line-height:22px;
+    padding:10px;
+}
+
+.facility-row{
+    margin-top:5%;
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.facility-col{
+    flex-basis:31%;
+    text-align:left;
+}
+
+.facility-col img{
+    width:100%;
+    border-radius:10px;
+}
+
+.facility-col h3{
+    margin-top:16px;
+    margin-bottom:15px;
+}
+
+.facility-col p{
+    padding:0;
+}
+
+/*=========================
+      TESTIMONIALS
+=========================*/
+
+.testimonials{
+    width:80%;
+    margin:auto;
+    padding-top:100px;
+    text-align:center;
+}
+
+.testimonials h1{
+    font-size:36px;
+}
+
+.testimonials p{
+    color:#777;
+    line-height:22px;
+}
+
+.testimonial-row{
+    margin-top:5%;
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.testimonial-col{
+    flex-basis:48%;
+    background:#fff3f3;
+    border-radius:10px;
+    padding:25px;
+    display:flex;
+    text-align:left;
+}
+
+.testimonial-col img{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    margin-right:20px;
+}
+
+.testimonial-col h3{
+    margin-top:15px;
+}
+
+.stars{
+    color:#f44336;
+    margin-top:10px;
+}
+
+/*=========================
+     CALL TO ACTION
+=========================*/
+
+.cta{
+    width:80%;
+    margin:100px auto;
+    background-image:
+    linear-gradient(rgba(0,0,0,.7),
+    rgba(0,0,0,.7)),
+    url(images/banner2.jpeg);
+
+    background-position:center;
+    background-size:cover;
+    border-radius:10px;
+    text-align:center;
+    padding:100px 0;
+}
+
+.cta h1{
+    color:#fff;
+    margin-bottom:40px;
+}
+
+/*=========================
+         FOOTER
+=========================*/
+
+.footer{
+    width:100%;
+    text-align:center;
+    padding:30px 0;
+}
+
+.footer h4{
+    margin-bottom:25px;
+    font-weight:600;
+}
+
+.footer p{
+    color:#777;
+    line-height:22px;
+    padding:0 20px;
+}
+
+.icons{
+    margin:20px 0;
+}
+
+.icons i{
+    color:#f44336;
+    margin:0 13px;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.icons i:hover{
+    transform:translateY(-3px);
+}
+
+.fa-heart{
+    color:#f44336;
+}
+
+/*=========================
+    MOBILE RESPONSIVE
+=========================*/
+
+@media(max-width:700px){
+
+    .campus-row,
+    .facility-row,
+    .testimonial-row{
+        flex-direction:column;
+    }
+
+    .campus-col,
+    .facility-col,
+    .testimonial-col{
+        flex-basis:100%;
+    }
+
+    .testimonial-col{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .testimonial-col img{
+        margin:0 auto 20px;
+    }
+
+    .facility-col{
+        text-align:center;
+    }
+
+    .facility-col h3{
+        text-align:center;
+    }
+
+    .cta h1{
+        font-size:24px;
+        padding:0 20px;
+    }
+
+    .campus,
+    .course,
+    .facilities,
+    .testimonials{
+        width:90%;
+    }
+}
